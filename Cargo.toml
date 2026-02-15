@@ -1,0 +1,10 @@
+[package]
+name = "Tensor_Library"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+wgpu = { version = "24", features = ["wgsl"] }
+pollster = "0.3"
+bytemuck = { version = "1.14", features = ["derive"] }
+rand = "0.8"
